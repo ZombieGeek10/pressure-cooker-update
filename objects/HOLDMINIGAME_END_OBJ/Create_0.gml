@@ -1,0 +1,1 @@
+sliders_on_goal = 0;
